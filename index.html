@@ -1,306 +1,1278 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ChemNext Global | B2B Chemical Sourcing, Surat India</title>
-<meta name="description" content="B2B chemical sourcing and trading based in Surat, Gujarat, India: fluorescent probes, APIs, intermediates, dyes and specialty chemicals.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--n:#102d46;--n2:#0a2033;--t:#00a89a;--tl:#77e0d5;--p:#edf5f6;--m:#5b6d79;--ink:#1c3445;--line:#dce7eb;
---h:'Bricolage Grotesque',Arial,sans-serif;--b:'Figtree',Arial,sans-serif;--hh:72px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;font:16px/1.6 var(--b);color:var(--ink)}
-a{text-decoration:none;color:inherit}
-h1,h2,h3{font-family:var(--h);margin:0}
-:focus-visible{outline:3px solid var(--t);outline-offset:2px}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ChemNext Global | B2B Chemical Sourcing, Surat India</title>
+  <meta name="description"
+    content="B2B chemical sourcing and trading based in Surat, Gujarat, India: fluorescent probes, APIs, intermediates, dyes and specialty chemicals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --n: #102d46;
+      --n2: #0a2033;
+      --t: #00a89a;
+      --tl: #77e0d5;
+      --p: #edf5f6;
+      --m: #5b6d79;
+      --ink: #1c3445;
+      --line: #dce7eb;
+      --h: 'Bricolage Grotesque', Arial, sans-serif;
+      --b: 'Figtree', Arial, sans-serif;
+      --hh: 72px
+    }
 
-.top{background:var(--n);color:#fff;padding:9px 6%;font-size:13px}
+    * {
+      box-sizing: border-box
+    }
 
-/* header + nav */
-header{position:sticky;top:0;z-index:50;height:var(--hh);padding:0 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;box-shadow:0 2px 12px #0001}
-.logo{font:800 23px var(--h);color:var(--n)}.logo span{color:var(--t)}
-nav{display:flex;align-self:stretch}
-nav>ul{list-style:none;margin:0;padding:0;display:flex;gap:6px}
-nav>ul>li{display:flex;align-items:center}
-.nl{display:flex;align-items:center;gap:6px;height:100%;padding:0 12px;font:600 14px var(--b);color:var(--n);background:none;border:0;cursor:pointer;position:relative}
-.nl::after{content:"";position:absolute;left:12px;right:12px;bottom:14px;height:2px;background:var(--t);transform:scaleX(0);transform-origin:left;transition:transform .25s}
-.nl:hover::after,.has-mega:hover>.nl::after,.has-mega.open>.nl::after{transform:scaleX(1)}
-.chev{width:9px;height:9px;transition:transform .25s}
-.has-mega:hover .chev,.has-mega.open .chev{transform:rotate(180deg)}
-.btn{display:inline-block;background:var(--t);color:#fff;padding:11px 18px;border-radius:5px;font:600 14px var(--b);border:0;cursor:pointer;transition:background .2s,transform .2s}
-.btn:hover{background:#008f84;transform:translateY(-2px)}
-.burger{display:none;background:none;border:1px solid var(--line);border-radius:5px;padding:8px 10px;cursor:pointer;color:var(--n);font:600 14px var(--b)}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px
+    }
 
-/* mega menu */
-.mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--line);box-shadow:0 18px 30px #102d4622;
-opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s,transform .22s,visibility 0s .22s}
-.has-mega:hover>.mega,.has-mega:focus-within>.mega,.has-mega.open>.mega{opacity:1;visibility:visible;transform:none;transition-delay:0s}
-.mega-in{display:grid;grid-template-columns:280px 1fr;max-width:1100px;margin:auto;min-height:290px}
-.cats{background:var(--p);padding:14px 0;display:flex;flex-direction:column}
-.cat{text-align:left;background:none;border:0;border-left:3px solid transparent;padding:12px 24px;font:600 15px var(--b);color:var(--n);cursor:pointer;transition:background .2s,border-color .2s,padding .2s}
-.cat:hover,.cat.on{background:#fff;border-left-color:var(--t);padding-left:30px}
-.pane{display:none;padding:26px 34px}
-.pane.on{display:block;animation:slide .35s ease both}
-@keyframes slide{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
-.pane h3{font-size:20px;color:var(--n)}
-.pane>p{margin:4px 0 18px;color:var(--m);font-size:14px;max-width:60ch}
-.items{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.items a{display:block;border:1px solid var(--line);border-radius:6px;padding:11px 14px;font-size:14px;font-weight:500;color:var(--n);transition:border-color .2s,background .2s,transform .2s}
-.items a:hover{border-color:var(--t);background:#f4fbfa;transform:translateY(-2px)}
+    body {
+      margin: 0;
+      font: 16px/1.6 var(--b);
+      color: var(--ink)
+    }
 
-/* hero */
-.hero{background:linear-gradient(115deg,#102d46,#087f78);color:#fff;padding:80px 8%;display:grid;grid-template-columns:1.4fr .8fr;gap:36px;align-items:center;overflow:hidden}
-.eyebrow{color:var(--tl);font-size:13px;font-weight:600;letter-spacing:.04em}
-h1{font-size:clamp(40px,6vw,60px);line-height:1.05;margin:12px 0;font-weight:800}
-.hero p{color:#e1edf0;font-size:17px;max-width:52ch}
-.hero .btn{margin-top:8px}
-.l{opacity:0;transform:translateY(22px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
-.l1{animation-delay:.1s}.l2{animation-delay:.28s}.l3{animation-delay:.46s}.l4{animation-delay:.64s}
-@keyframes up{to{opacity:1;transform:none}}
-.glass{border:1px solid #ffffff55;background:#ffffff12;padding:24px;border-radius:12px;opacity:0;animation:up .9s .5s cubic-bezier(.2,.7,.2,1) forwards}
-.glass h3{font-size:19px;margin:6px 0}.glass p{font-size:14px;margin:0 0 12px}
-.glass hr{border:0;border-top:1px solid #ffffff44;margin:14px 0}
-.mol{width:100%;height:auto;display:block;margin-bottom:6px}
-.mol path{fill:none;stroke:var(--tl);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s .9s ease forwards}
-.mol .dbl{stroke-width:1.6;opacity:.7}
-.mol circle{fill:#fff;opacity:0;animation:pop .5s 2.4s forwards,pulse 3s 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes pop{to{opacity:1}}
-@keyframes pulse{50%{transform:scale(1.5)}}
+    a {
+      text-decoration: none;
+      color: inherit
+    }
 
-/* sections */
-section{padding:64px 7%}
-.head{text-align:center;max-width:700px;margin:0 auto 30px}
-.head h2{color:var(--n);font-size:clamp(26px,3.4vw,34px)}
-.head p{color:var(--m)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:auto}
-.card{border:1px solid var(--line);border-top:3px solid var(--line);border-radius:9px;padding:22px;background:#fff;transition:border-top-color .25s,transform .25s,box-shadow .25s}
-.card:hover{border-top-color:var(--t);transform:translateY(-4px);box-shadow:0 10px 24px #102d4614}
-.card h3{color:var(--n);font-size:19px}
-.card p{font-size:14px;color:var(--m)}
-.card a{font-weight:600;font-size:14px;color:#00796f}
-.pale{background:var(--p)}
-.steps{list-style:none;counter-reset:s;padding:0;margin:0 auto;max-width:1100px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:9px;padding:18px;font-weight:600;color:var(--n);font-size:15px}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--t);color:#fff;font:700 14px var(--h);margin-bottom:10px}
-.about{max-width:700px;margin:auto;text-align:center}
-.contact{background:var(--n);color:#fff}
-.contact h2{color:#fff}.contact .head p{color:#d6e5e9}
-form{max-width:760px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-input,select,textarea{padding:13px;border:1px solid #cbd9df;border-radius:5px;font:inherit;width:100%;color:var(--ink);background:#fff}
-textarea{grid-column:1/-1;min-height:95px}
-form .btn{grid-column:1/-1;justify-self:start;font-size:16px}
-.note{text-align:center;font-size:12px;color:#9fb6bf}
-footer{background:var(--n2);color:#d5e2e7;padding:22px 7%;font-size:13px}
+    h1,
+    h2,
+    h3 {
+      font-family: var(--h);
+      margin: 0
+    }
 
-/* scroll reveal */
-.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-.js .rv.in{opacity:1;transform:none}
+    :focus-visible {
+      outline: 3px solid var(--t);
+      outline-offset: 2px
+    }
 
-/* responsive */
-@media(max-width:980px){
- .burger{display:block}
- nav{position:absolute;left:0;right:0;top:100%;background:#fff;box-shadow:0 12px 20px #0002;max-height:0;overflow:hidden;transition:max-height .35s}
- nav.show{max-height:85vh;overflow:auto}
- nav>ul{flex-direction:column;gap:0;padding:8px 6% 16px}
- nav>ul>li{display:block;border-bottom:1px solid var(--line)}
- .nl{height:48px;width:100%;justify-content:space-between;padding:0}.nl::after{display:none}
- .mega{position:static;box-shadow:none;border:0;display:none;opacity:1;visibility:visible;transform:none}
- .has-mega:hover>.mega,.has-mega:focus-within>.mega{display:none}
- .has-mega.open>.mega{display:block}
- .mega-in{grid-template-columns:1fr;min-height:0}
- .cats{flex-direction:row;overflow-x:auto;padding:0}
- .cat{white-space:nowrap;padding:12px 16px;border-left:0;border-bottom:3px solid transparent}
- .cat:hover,.cat.on{padding-left:16px;border-bottom-color:var(--t)}
- .pane{padding:18px 0}
- .items{grid-template-columns:1fr 1fr}
- .hero{grid-template-columns:1fr}
- .grid{grid-template-columns:1fr 1fr}
- .steps{grid-template-columns:1fr 1fr}
- header>.btn{display:none}
-}
-@media(max-width:560px){.grid,form,.steps,.items{grid-template-columns:1fr}textarea{grid-column:auto}}
-@media(prefers-reduced-motion:reduce){
- *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}
- html{scroll-behavior:auto}
- .l,.glass{opacity:1;transform:none}.mol path{stroke-dashoffset:0}.mol circle{opacity:1}
-}
-</style>
+    .top {
+      background: var(--n);
+      color: #fff;
+      padding: 9px 6%;
+      font-size: 13px
+    }
+
+    /* header + nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: var(--hh);
+      padding: 0 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: #fff;
+      box-shadow: 0 2px 12px #0001
+    }
+
+    .logo {
+      font: 800 23px var(--h);
+      color: var(--n)
+    }
+
+    .logo span {
+      color: var(--t)
+    }
+
+    nav {
+      display: flex;
+      align-self: stretch
+    }
+
+    nav>ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 6px
+    }
+
+    nav>ul>li {
+      display: flex;
+      align-items: center
+    }
+
+    .nl {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      height: 100%;
+      padding: 0 12px;
+      font: 600 14px var(--b);
+      color: var(--n);
+      background: none;
+      border: 0;
+      cursor: pointer;
+      position: relative
+    }
+
+    .nl::after {
+      content: "";
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 14px;
+      height: 2px;
+      background: var(--t);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .25s
+    }
+
+    .nl:hover::after,
+    .has-mega:hover>.nl::after,
+    .has-mega.open>.nl::after {
+      transform: scaleX(1)
+    }
+
+    .chev {
+      width: 9px;
+      height: 9px;
+      transition: transform .25s
+    }
+
+    .has-mega:hover .chev,
+    .has-mega.open .chev {
+      transform: rotate(180deg)
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--t);
+      color: #fff;
+      padding: 11px 18px;
+      border-radius: 5px;
+      font: 600 14px var(--b);
+      border: 0;
+      cursor: pointer;
+      transition: background .2s, transform .2s
+    }
+
+    .btn:hover {
+      background: #008f84;
+      transform: translateY(-2px)
+    }
+
+    .burger {
+      display: none;
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 8px 10px;
+      cursor: pointer;
+      color: var(--n);
+      font: 600 14px var(--b)
+    }
+
+    /* mega menu */
+    .mega {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 100%;
+      background: #fff;
+      border-top: 1px solid var(--line);
+      box-shadow: 0 18px 30px #102d4622;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-8px);
+      transition: opacity .22s, transform .22s, visibility 0s .22s
+    }
+
+    .has-mega:hover>.mega,
+    .has-mega:focus-within>.mega,
+    .has-mega.open>.mega {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      transition-delay: 0s
+    }
+
+    .mega-in {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      max-width: 1100px;
+      margin: auto;
+      min-height: 290px
+    }
+
+    .cats {
+      background: var(--p);
+      padding: 14px 0;
+      display: flex;
+      flex-direction: column
+    }
+
+    .cat {
+      text-align: left;
+      background: none;
+      border: 0;
+      border-left: 3px solid transparent;
+      padding: 12px 24px;
+      font: 600 15px var(--b);
+      color: var(--n);
+      cursor: pointer;
+      transition: background .2s, border-color .2s, padding .2s
+    }
+
+    .cat:hover,
+    .cat.on {
+      background: #fff;
+      border-left-color: var(--t);
+      padding-left: 30px
+    }
+
+    .pane {
+      display: none;
+      padding: 26px 34px
+    }
+
+    .pane.on {
+      display: block;
+      animation: slide .35s ease both
+    }
+
+    @keyframes slide {
+      from {
+        opacity: 0;
+        transform: translateX(-14px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .pane h3 {
+      font-size: 20px;
+      color: var(--n)
+    }
+
+    .pane>p {
+      margin: 4px 0 18px;
+      color: var(--m);
+      font-size: 14px;
+      max-width: 60ch
+    }
+
+    .items {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px
+    }
+
+    .items a {
+      display: block;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 11px 14px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--n);
+      transition: border-color .2s, background .2s, transform .2s
+    }
+
+    .items a:hover {
+      border-color: var(--t);
+      background: #f4fbfa;
+      transform: translateY(-2px)
+    }
+
+    /* hero */
+    .hero {
+      background: linear-gradient(115deg, #102d46, #087f78);
+      color: #fff;
+      padding: 80px 8%;
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      gap: 36px;
+      align-items: center;
+      overflow: hidden
+    }
+
+    .eyebrow {
+      color: var(--tl);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .04em
+    }
+
+    h1 {
+      font-size: clamp(40px, 6vw, 60px);
+      line-height: 1.05;
+      margin: 12px 0;
+      font-weight: 800
+    }
+
+    .hero p {
+      color: #e1edf0;
+      font-size: 17px;
+      max-width: 52ch
+    }
+
+    .hero .btn {
+      margin-top: 8px
+    }
+
+    .l {
+      opacity: 0;
+      transform: translateY(22px);
+      animation: up .8s cubic-bezier(.2, .7, .2, 1) forwards
+    }
+
+    .l1 {
+      animation-delay: .1s
+    }
+
+    .l2 {
+      animation-delay: .28s
+    }
+
+    .l3 {
+      animation-delay: .46s
+    }
+
+    .l4 {
+      animation-delay: .64s
+    }
+
+    @keyframes up {
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .glass {
+      border: 1px solid #ffffff55;
+      background: #ffffff12;
+      padding: 24px;
+      border-radius: 12px;
+      opacity: 0;
+      animation: up .9s .5s cubic-bezier(.2, .7, .2, 1) forwards
+    }
+
+    .glass h3 {
+      font-size: 19px;
+      margin: 6px 0
+    }
+
+    .glass p {
+      font-size: 14px;
+      margin: 0 0 12px
+    }
+
+    .glass hr {
+      border: 0;
+      border-top: 1px solid #ffffff44;
+      margin: 14px 0
+    }
+
+    .mol {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 6px
+    }
+
+    .mol path {
+      fill: none;
+      stroke: var(--tl);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: draw 2.2s .9s ease forwards
+    }
+
+    .mol .dbl {
+      stroke-width: 1.6;
+      opacity: .7
+    }
+
+    .mol circle {
+      fill: #fff;
+      opacity: 0;
+      animation: pop .5s 2.4s forwards, pulse 3s 3s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center
+    }
+
+    @keyframes draw {
+      to {
+        stroke-dashoffset: 0
+      }
+    }
+
+    @keyframes pop {
+      to {
+        opacity: 1
+      }
+    }
+
+    @keyframes pulse {
+      50% {
+        transform: scale(1.5)
+      }
+    }
+
+    /* sections */
+    section {
+      padding: 64px 7%
+    }
+
+    .head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 30px
+    }
+
+    .head h2 {
+      color: var(--n);
+      font-size: clamp(26px, 3.4vw, 34px)
+    }
+
+    .head p {
+      color: var(--m)
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      max-width: 1100px;
+      margin: auto
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--line);
+      border-radius: 9px;
+      padding: 22px;
+      background: #fff;
+      transition: border-top-color .25s, transform .25s, box-shadow .25s
+    }
+
+    .card:hover {
+      border-top-color: var(--t);
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px #102d4614
+    }
+
+    .card h3 {
+      color: var(--n);
+      font-size: 19px
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--m)
+    }
+
+    .card a {
+      font-weight: 600;
+      font-size: 14px;
+      color: #00796f
+    }
+
+    .pale {
+      background: var(--p)
+    }
+
+    .steps {
+      list-style: none;
+      counter-reset: s;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px
+    }
+
+    .steps li {
+      counter-increment: s;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 18px;
+      font-weight: 600;
+      color: var(--n);
+      font-size: 15px
+    }
+
+    .steps li::before {
+      content: counter(s);
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--t);
+      color: #fff;
+      font: 700 14px var(--h);
+      margin-bottom: 10px
+    }
+
+    .about {
+      max-width: 700px;
+      margin: auto;
+      text-align: center
+    }
+
+    .contact {
+      background: var(--n);
+      color: #fff
+    }
+
+    .contact h2 {
+      color: #fff
+    }
+
+    .contact .head p {
+      color: #d6e5e9
+    }
+
+    form {
+      max-width: 760px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 13px;
+      border: 1px solid #cbd9df;
+      border-radius: 5px;
+      font: inherit;
+      width: 100%;
+      color: var(--ink);
+      background: #fff
+    }
+
+    textarea {
+      grid-column: 1/-1;
+      min-height: 95px
+    }
+
+    form .btn {
+      grid-column: 1/-1;
+      justify-self: start;
+      font-size: 16px
+    }
+
+    .note {
+      text-align: center;
+      font-size: 12px;
+      color: #9fb6bf
+    }
+
+    footer {
+      background: var(--n2);
+      color: #d5e2e7;
+      padding: 22px 7%;
+      font-size: 13px
+    }
+
+    /* scroll reveal */
+    .js .rv {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .6s ease, transform .6s ease
+    }
+
+    .js .rv.in {
+      opacity: 1;
+      transform: none
+    }
+
+    /* cyclohexane ring: each card shows images/NAME.jpg if it exists, else the NAME.svg illustration */
+    .ring {
+      position: relative;
+      max-width: 1000px;
+      margin: 0 auto;
+      aspect-ratio: 1/1;
+      container-type: inline-size
+    }
+
+    .bonds {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none
+    }
+
+    .bonds path {
+      fill: none;
+      stroke: var(--t);
+      stroke-width: 2.5;
+      stroke-linejoin: round;
+      opacity: .55
+    }
+
+    .js .bonds path {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      transition: stroke-dashoffset 2s ease
+    }
+
+    .js .bonds.in path {
+      stroke-dashoffset: 0
+    }
+
+    .core {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      translate: -50% -50%;
+      text-align: center;
+      color: var(--m);
+      font: 600 16px/1.4 var(--h)
+    }
+
+    .core b {
+      display: block;
+      font-size: 28px;
+      color: var(--n)
+    }
+
+    .node {
+      --ov: linear-gradient(90deg, rgba(255, 255, 255, .94) 0, rgba(255, 255, 255, .84) 38%, rgba(255, 255, 255, 0) 66%);
+      position: absolute;
+      width: 32%;
+      aspect-ratio: 1.9;
+      translate: -50% -50%;
+      z-index: 1;
+      padding: 16px 18px;
+      overflow: hidden;
+      border-width: 1px;
+      border-color: var(--line);
+      background-color: #e8f0f4;
+      background-image: var(--ov), var(--img);
+      background-size: cover;
+      background-position: right center;
+      background-repeat: no-repeat;
+      color: var(--n)
+    }
+
+    .node.dark {
+      --ov: linear-gradient(90deg, rgba(5, 36, 46, .9) 0, rgba(5, 36, 46, .65) 42%, rgba(5, 36, 46, 0) 68%)
+    }
+
+    .node:hover {
+      border-color: var(--t)
+    }
+
+    .node h3 {
+      font-size: 18px;
+      font-size: clamp(15px, 1.85cqw, 19px);
+      line-height: 1.2;
+      max-width: 58%
+    }
+
+    .node h3::after {
+      content: "";
+      display: block;
+      width: 34px;
+      height: 3px;
+      border-radius: 2px;
+      background: var(--t);
+      margin: 9px 0 8px
+    }
+
+    .node p {
+      font-size: 13px;
+      font-size: clamp(12px, 1.35cqw, 14px);
+      line-height: 1.4;
+      margin: 0;
+      max-width: 50%;
+      color: #243f50
+    }
+
+    .node.dark,
+    .node.dark h3 {
+      color: #fff
+    }
+
+    .node.dark p {
+      color: #cfe9e7
+    }
+
+    .node a::after {
+      content: "";
+      position: absolute;
+      inset: 0
+    }
+
+    .go {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #fff;
+      color: var(--n);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 2px 8px #102d4633;
+      transition: transform .25s, background .25s, color .25s
+    }
+
+    .go svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round
+    }
+
+    .node:hover .go {
+      transform: translateX(3px);
+      background: var(--t);
+      color: #fff
+    }
+
+    .n1 {
+      --img: url(images/fluorescent.jpg);
+      left: 50%;
+      top: 10.5%
+    }
+
+    .n2 {
+      --img: url(images/apis.jpg);
+      left: 20%;
+      top: 30.5%
+    }
+
+    .n3 {
+      --img: url(images/dyes.jpg);
+      left: 80%;
+      top: 30.5%
+    }
+
+    .n4 {
+      --img: url(images/specialty.jpg);
+      left: 20%;
+      top: 69.5%
+    }
+
+    .n5 {
+      --img: url(images/synthesis.jpg);
+      left: 80%;
+      top: 69.5%
+    }
+
+    .n6 {
+      --img: url(images/consultancy.jpg);
+      left: 50%;
+      top: 89.5%
+    }
+
+    .js .card.rv {
+      transition: opacity .6s ease, transform .6s ease, border-top-color .25s, box-shadow .25s
+    }
+
+    .js .card.rv.in:hover {
+      transform: translateY(-4px)
+    }
+
+    /* responsive */
+    @media(max-width:980px) {
+      .burger {
+        display: block
+      }
+
+      nav {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        background: #fff;
+        box-shadow: 0 12px 20px #0002;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height .35s
+      }
+
+      nav.show {
+        max-height: 85vh;
+        overflow: auto
+      }
+
+      nav>ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 6% 16px
+      }
+
+      nav>ul>li {
+        display: block;
+        border-bottom: 1px solid var(--line)
+      }
+
+      .nl {
+        height: 48px;
+        width: 100%;
+        justify-content: space-between;
+        padding: 0
+      }
+
+      .nl::after {
+        display: none
+      }
+
+      .mega {
+        position: static;
+        box-shadow: none;
+        border: 0;
+        display: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none
+      }
+
+      .has-mega:hover>.mega,
+      .has-mega:focus-within>.mega {
+        display: none
+      }
+
+      .has-mega.open>.mega {
+        display: block
+      }
+
+      .mega-in {
+        grid-template-columns: 1fr;
+        min-height: 0
+      }
+
+      .cats {
+        flex-direction: row;
+        overflow-x: auto;
+        padding: 0
+      }
+
+      .cat {
+        white-space: nowrap;
+        padding: 12px 16px;
+        border-left: 0;
+        border-bottom: 3px solid transparent
+      }
+
+      .cat:hover,
+      .cat.on {
+        padding-left: 16px;
+        border-bottom-color: var(--t)
+      }
+
+      .pane {
+        padding: 18px 0
+      }
+
+      .items {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .hero {
+        grid-template-columns: 1fr
+      }
+
+      .grid {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .steps {
+        grid-template-columns: 1fr 1fr
+      }
+
+      header>.btn {
+        display: none
+      }
+    }
+
+    @media(max-width:560px) {
+
+      .grid,
+      form,
+      .steps,
+      .items {
+        grid-template-columns: 1fr
+      }
+
+      textarea {
+        grid-column: auto
+      }
+    }
+
+    @media(max-width:1100px) {
+      .ring {
+        aspect-ratio: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px
+      }
+
+      .bonds,
+      .core {
+        display: none
+      }
+
+      .ring .node {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: auto;
+        translate: none;
+        aspect-ratio: auto;
+        min-height: 165px
+      }
+    }
+
+    @media(max-width:560px) {
+      .ring {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-delay: 0s !important;
+        transition-duration: .01ms !important;
+        transition-delay: 0s !important
+      }
+
+      html {
+        scroll-behavior: auto
+      }
+
+      .l,
+      .glass {
+        opacity: 1;
+        transform: none
+      }
+
+      .mol path {
+        stroke-dashoffset: 0
+      }
+
+      .mol circle {
+        opacity: 1
+      }
+    }
+  </style>
 </head>
-<body>
-<div class="top">Surat, Gujarat, India &nbsp;|&nbsp; B2B Chemical Sourcing &amp; Trading</div>
 
-<header>
-  <a class="logo" href="#home">CHEMNEXT <span>GLOBAL</span></a>
-  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main">
-    <ul>
-      <li><a class="nl" href="#home">Home</a></li>
-      <li class="has-mega" id="pm">
-        <button class="nl" id="pbtn" aria-expanded="false" aria-controls="mega">Products
-          <svg class="chev" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-        </button>
-        <div class="mega" id="mega">
-          <div class="mega-in">
-            <div class="cats" role="tablist" aria-label="Product categories">
-              <button class="cat on" data-t="fluor">Fluorescent Probes</button>
-              <button class="cat" data-t="api">APIs</button>
-              <button class="cat" data-t="apii">API Intermediates</button>
-              <button class="cat" data-t="dyes">Dyes &amp; Pigments</button>
-              <button class="cat" data-t="dyei">Dye Intermediates</button>
-              <button class="cat" data-t="spec">Specialty Chemicals</button>
-            </div>
-            <div class="panes">
-              <div class="pane on" id="fluor"><h3>Fluorescent Probes</h3><p>Research-use probes sourced to your specification.</p>
-                <div class="items" data-cat="Fluorescent probes"><a href="#contact">BODIPY dyes</a><a href="#contact">BOPHY dyes</a><a href="#contact">Boranil dyes</a><a href="#contact">Custom probes</a></div></div>
-              <div class="pane" id="api"><h3>APIs</h3><p>Active pharmaceutical ingredients, subject to applicable licences and regulatory requirements.</p>
-                <div class="items" data-cat="APIs"><a href="#contact">Anti-infectives</a><a href="#contact">Cardiovascular</a><a href="#contact">Antidiabetics</a><a href="#contact">Pain &amp; inflammation</a></div></div>
-              <div class="pane" id="apii"><h3>API Intermediates</h3><p>Selected pharmaceutical building blocks.</p>
-                <div class="items" data-cat="API intermediates"><a href="#contact">Pharmaceutical building blocks</a><a href="#contact">Aromatic intermediates</a><a href="#contact">Heterocyclic intermediates</a></div></div>
-              <div class="pane" id="dyes"><h3>Dyes &amp; Pigments</h3><p>For textile, leather, paper and industrial use.</p>
-                <div class="items" data-cat="Dyes & pigments"><a href="#contact">Reactive dyes</a><a href="#contact">Acid dyes</a><a href="#contact">Direct dyes</a><a href="#contact">Disperse dyes</a><a href="#contact">Basic dyes</a><a href="#contact">Solvent dyes</a><a href="#contact">Pigments</a></div></div>
-              <div class="pane" id="dyei"><h3>Dye Intermediates</h3><p>Verified intermediate categories for dye manufacturers.</p>
-                <div class="items" data-cat="Dye intermediates"><a href="#contact">Aromatic intermediates</a><a href="#contact">Naphthalene intermediates</a><a href="#contact">Anthraquinone intermediates</a></div></div>
-              <div class="pane" id="spec"><h3>Specialty Chemicals</h3><p>Fine chemicals and hard-to-find materials.</p>
-                <div class="items" data-cat="Specialty chemicals"><a href="#contact">Fine chemicals</a><a href="#contact">Research reagents</a><a href="#contact">Custom sourcing</a></div></div>
+<body>
+  <div class="top">Surat, Gujarat, India &nbsp;|&nbsp; B2B Chemical Sourcing &amp; Trading</div>
+
+  <header>
+    <a class="logo" href="#home">CHEMNEXT <span>GLOBAL</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a class="nl" href="#home">Home</a></li>
+        <li class="has-mega" id="pm">
+          <button class="nl" id="pbtn" aria-expanded="false" aria-controls="mega">Products
+            <svg class="chev" viewBox="0 0 10 10" aria-hidden="true">
+              <path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" />
+            </svg>
+          </button>
+          <div class="mega" id="mega">
+            <div class="mega-in">
+              <div class="cats" role="tablist" aria-label="Product categories">
+                <button class="cat on" data-t="fluor">Fluorescent Probes</button>
+                <button class="cat" data-t="apii">APIs &amp; Intermediates</button>
+                <button class="cat" data-t="dyes">Dyes &amp; Intermediates</button>
+                <button class="cat" data-t="spec">Specialty Chemicals</button>
+                <button class="cat" data-t="cust">Custom Synthesis</button>
+                <button class="cat" data-t="cons">Consultancy</button>
+              </div>
+              <div class="panes">
+                <div class="pane on" id="fluor">
+                  <h3>Fluorescent Probes</h3>
+                  <p>Research-use probes sourced to your specification.</p>
+                  <div class="items" data-cat="Fluorescent probes"><a href="#contact">BODIPY dyes</a><a
+                      href="#contact">BOPHY dyes</a><a href="#contact">Boranil dyes</a><a href="#contact">Custom
+                      probes</a></div>
+                </div>
+                <div class="pane" id="apii">
+                  <h3>APIs &amp; Intermediates</h3>
+                  <p>Active pharmaceutical ingredients and building blocks, subject to applicable licences and
+                    regulatory requirements.</p>
+                  <div class="items" data-cat="APIs & intermediates"><a href="#contact">Anti-infectives</a><a
+                      href="#contact">Cardiovascular</a><a href="#contact">Antidiabetics</a><a href="#contact">Pain
+                      &amp; inflammation</a><a href="#contact">Pharmaceutical building blocks</a><a
+                      href="#contact">Heterocyclic intermediates</a></div>
+                </div>
+                <div class="pane" id="dyes">
+                  <h3>Dyes &amp; Intermediates</h3>
+                  <p>Dyes and pigments for textile and industrial use, plus the intermediates behind them.</p>
+                  <div class="items" data-cat="Dyes & intermediates"><a href="#contact">Reactive dyes</a><a
+                      href="#contact">Acid dyes</a><a href="#contact">Direct dyes</a><a href="#contact">Disperse
+                      dyes</a><a href="#contact">Basic dyes</a><a href="#contact">Solvent dyes</a><a
+                      href="#contact">Pigments</a><a href="#contact">Naphthalene intermediates</a><a
+                      href="#contact">Anthraquinone intermediates</a></div>
+                </div>
+                <div class="pane" id="spec">
+                  <h3>Specialty Chemicals</h3>
+                  <p>Fine chemicals and hard-to-find materials.</p>
+                  <div class="items" data-cat="Specialty chemicals"><a href="#contact">Fine chemicals</a><a
+                      href="#contact">Research reagents</a><a href="#contact">Custom sourcing</a></div>
+                </div>
+                <div class="pane" id="cust">
+                  <h3>Custom Synthesis</h3>
+                  <p>Made-to-order molecules built to your structure and purity requirements.</p>
+                  <div class="items" data-cat="Custom synthesis"><a href="#contact">Custom molecules</a><a
+                      href="#contact">Probe &amp; dye design</a><a href="#contact">Scale-up requests</a></div>
+                </div>
+                <div class="pane" id="cons">
+                  <h3>Consultancy</h3>
+                  <p>Practical guidance for chemical buyers and research teams.</p>
+                  <div class="items" data-cat="Consultancy"><a href="#contact">Sourcing advisory</a><a
+                      href="#contact">Specification matching</a><a href="#contact">Technical consultation</a></div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      </li>
-      <li><a class="nl" href="#industries">Industries</a></li>
-      <li><a class="nl" href="#quality">Quality</a></li>
-      <li><a class="nl" href="#about">About</a></li>
-      <li><a class="nl" href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-  <a class="btn" href="#contact">Request a Quote</a>
-</header>
+        </li>
+        <li><a class="nl" href="#industries">Industries</a></li>
+        <li><a class="nl" href="#quality">Quality</a></li>
+        <li><a class="nl" href="#about">About</a></li>
+        <li><a class="nl" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#contact">Request a Quote</a>
+  </header>
 
-<div class="hero" id="home">
-  <div>
-    <div class="eyebrow l l1">Surat, Gujarat, India</div>
-    <h1 class="l l2">Chemistry for<br>what’s next.</h1>
-    <p class="l l3">Your B2B sourcing partner for fluorescent probes, pharmaceutical raw materials, dyes, intermediates and specialty chemicals.</p>
-    <a class="btn l l4" href="#products">Explore Products</a>
+  <div class="hero" id="home">
+    <div>
+      <div class="eyebrow l l1">Surat, Gujarat, India</div>
+      <h1 class="l l2">Chemistry for<br>what’s next.</h1>
+      <p class="l l3">Your B2B sourcing partner for fluorescent probes, pharmaceutical raw materials, dyes,
+        intermediates and specialty chemicals.</p>
+      <a class="btn l l4" href="#products">Explore Products</a>
+    </div>
+    <div class="glass">
+      <svg class="mol" viewBox="0 0 230 150" aria-hidden="true">
+        <path pathLength="1" d="M80 40L114.6 60L114.6 100L80 120L45.4 100L45.4 60Z" />
+        <path pathLength="1" d="M114.6 60L149.3 40L183.9 60L183.9 100L149.3 120L114.6 100" />
+        <path class="dbl" pathLength="1" d="M52 64L80 48M108 66V94M52 96L80 112" />
+        <path pathLength="1" d="M183.9 60L215 42M45.4 100L16 118" />
+        <circle cx="215" cy="42" r="4" />
+        <circle cx="16" cy="118" r="4" />
+        <circle cx="149.3" cy="80" r="3" />
+      </svg>
+      <h3>Specialty chemical sourcing</h3>
+      <p>Product identification, specification matching, supplier-document review and enquiry coordination.</p>
+      <hr>
+      <h3>One platform. Multiple categories.</h3>
+      <p style="margin:0">For research, pharmaceutical, textile and industrial buyers.</p>
+    </div>
   </div>
-  <div class="glass">
-    <svg class="mol" viewBox="0 0 230 150" aria-hidden="true">
-      <path pathLength="1" d="M80 40L114.6 60L114.6 100L80 120L45.4 100L45.4 60Z"/>
-      <path pathLength="1" d="M114.6 60L149.3 40L183.9 60L183.9 100L149.3 120L114.6 100"/>
-      <path class="dbl" pathLength="1" d="M52 64L80 48M108 66V94M52 96L80 112"/>
-      <path pathLength="1" d="M183.9 60L215 42M45.4 100L16 118"/>
-      <circle cx="215" cy="42" r="4"/><circle cx="16" cy="118" r="4"/><circle cx="149.3" cy="80" r="3"/>
-    </svg>
-    <h3>Specialty chemical sourcing</h3>
-    <p>Product identification, specification matching, supplier-document review and enquiry coordination.</p>
-    <hr>
-    <h3>One platform. Multiple categories.</h3>
-    <p style="margin:0">For research, pharmaceutical, textile and industrial buyers.</p>
-  </div>
-</div>
 
-<section id="products">
-  <div class="head rv"><h2>Our Product Portfolio</h2><p>Product availability and specifications are confirmed individually.</p></div>
-  <div class="grid">
-    <div class="card rv"><h3>Fluorescent Probes</h3><p>BODIPY, BOPHY, Boranil and other research-use fluorescent probes.</p><a href="#contact" data-pick="Fluorescent probes">Enquire</a></div>
-    <div class="card rv"><h3>APIs</h3><p>Active pharmaceutical ingredients, subject to applicable licences and regulatory requirements.</p><a href="#contact" data-pick="APIs">Enquire</a></div>
-    <div class="card rv"><h3>API Intermediates</h3><p>Selected pharmaceutical building blocks, aromatic and heterocyclic intermediates.</p><a href="#contact" data-pick="API intermediates">Enquire</a></div>
-    <div class="card rv"><h3>Dyes &amp; Pigments</h3><p>Reactive, acid, direct, disperse, basic and solvent dyes; pigments.</p><a href="#contact" data-pick="Dyes & pigments">Enquire</a></div>
-    <div class="card rv"><h3>Dye Intermediates</h3><p>Aromatic, naphthalene, anthraquinone and other verified intermediate categories.</p><a href="#contact" data-pick="Dye intermediates">Enquire</a></div>
-    <div class="card rv"><h3>Specialty Chemicals</h3><p>Fine chemicals, research reagents and custom sourcing requests.</p><a href="#contact" data-pick="Specialty chemicals">Enquire</a></div>
-  </div>
-</section>
+  <section id="products">
+    <div class="head rv">
+      <h2>Our Product Portfolio</h2>
+      <p>Product availability and specifications are confirmed individually. APIs are subject to applicable licences and
+        regulations.</p>
+    </div>
+    <div class="ring">
+      <svg class="bonds rv" viewBox="0 0 1000 1000" aria-hidden="true">
+        <path pathLength="1" d="M500 105L800 305L800 695L500 895L200 695L200 305Z" />
+      </svg>
+      <div class="core" aria-hidden="true"><b>One ring.</b>Six ways we help.</div>
+      <div class="card node n1 rv">
+        <h3>Fluorescent Probes</h3>
+        <p>Sensing, imaging and bioanalytical research</p><a href="#contact" data-pick="Fluorescent probes"
+          aria-label="Enquire about fluorescent probes"><span class="go" aria-hidden="true"><svg viewBox="0 0 20 20">
+              <path d="M4 10h11M11 5l5 5-5 5" />
+            </svg></span></a>
+      </div>
+      <div class="card node n2 rv">
+        <h3>APIs &amp; Intermediates</h3>
+        <p>Pharmaceutical ingredients and key building blocks</p><a href="#contact" data-pick="APIs & intermediates"
+          aria-label="Enquire about APIs and intermediates"><span class="go" aria-hidden="true"><svg
+              viewBox="0 0 20 20">
+              <path d="M4 10h11M11 5l5 5-5 5" />
+            </svg></span></a>
+      </div>
+      <div class="card node n3 rv">
+        <h3>Dyes &amp; Intermediates</h3>
+        <p>Dyes, pigments and their intermediates</p><a href="#contact" data-pick="Dyes & intermediates"
+          aria-label="Enquire about dyes and intermediates"><span class="go" aria-hidden="true"><svg
+              viewBox="0 0 20 20">
+              <path d="M4 10h11M11 5l5 5-5 5" />
+            </svg></span></a>
+      </div>
+      <div class="card node n4 rv">
+        <h3>Specialty Chemicals</h3>
+        <p>Fine chemicals and research reagents</p><a href="#contact" data-pick="Specialty chemicals"
+          aria-label="Enquire about specialty chemicals"><span class="go" aria-hidden="true"><svg viewBox="0 0 20 20">
+              <path d="M4 10h11M11 5l5 5-5 5" />
+            </svg></span></a>
+      </div>
+      <div class="card node n5 rv">
+        <h3>Custom Synthesis</h3>
+        <p>Made-to-order molecules to your specification</p><a href="#contact" data-pick="Custom synthesis"
+          aria-label="Enquire about custom synthesis"><span class="go" aria-hidden="true"><svg viewBox="0 0 20 20">
+              <path d="M4 10h11M11 5l5 5-5 5" />
+            </svg></span></a>
+      </div>
+      <div class="card node n6 rv">
+        <h3>Consultancy</h3>
+        <p>Sourcing, specifications and supplier documents</p><a href="#contact" data-pick="Consultancy"
+          aria-label="Enquire about consultancy"><span class="go" aria-hidden="true"><svg viewBox="0 0 20 20">
+              <path d="M4 10h11M11 5l5 5-5 5" />
+            </svg></span></a>
+      </div>
+    </div>
+  </section>
 
-<section class="pale" id="industries">
-  <div class="head rv"><h2>Industries We Aim to Serve</h2><p>Building connections across Gujarat and wider Indian markets.</p></div>
-  <div class="grid">
-    <div class="card rv"><h3>Pharmaceutical</h3><p>Manufacturers and eligible B2B buyers.</p></div>
-    <div class="card rv"><h3>Textile &amp; Dyeing</h3><p>Textile processors, dye houses and chemical buyers.</p></div>
-    <div class="card rv"><h3>Research &amp; Life Sciences</h3><p>Universities, laboratories and research organisations.</p></div>
-  </div>
-</section>
+  <section class="pale" id="industries">
+    <div class="head rv">
+      <h2>Industries We Aim to Serve</h2>
+      <p>Building connections across Gujarat and wider Indian markets.</p>
+    </div>
+    <div class="grid">
+      <div class="card rv">
+        <h3>Pharmaceutical</h3>
+        <p>Manufacturers and eligible B2B buyers.</p>
+      </div>
+      <div class="card rv">
+        <h3>Textile &amp; Dyeing</h3>
+        <p>Textile processors, dye houses and chemical buyers.</p>
+      </div>
+      <div class="card rv">
+        <h3>Research &amp; Life Sciences</h3>
+        <p>Universities, laboratories and research organisations.</p>
+      </div>
+    </div>
+  </section>
 
-<section id="quality">
-  <div class="head rv"><h2>Responsible Sourcing</h2><p>Every enquiry follows the same five steps.</p></div>
-  <ol class="steps">
-    <li class="rv">Identify the product</li><li class="rv">Match specifications</li><li class="rv">Review supplier documentation</li><li class="rv">Confirm the quotation</li><li class="rv">Coordinate supply</li>
-  </ol>
-</section>
+  <section id="quality">
+    <div class="head rv">
+      <h2>Responsible Sourcing</h2>
+      <p>Every enquiry follows the same five steps.</p>
+    </div>
+    <ol class="steps">
+      <li class="rv">Identify the product</li>
+      <li class="rv">Match specifications</li>
+      <li class="rv">Review supplier documentation</li>
+      <li class="rv">Confirm the quotation</li>
+      <li class="rv">Coordinate supply</li>
+    </ol>
+  </section>
 
-<section class="pale" id="about">
-  <div class="about rv">
-    <h2 style="color:var(--n);font-size:clamp(26px,3.4vw,34px)">About ChemNext Global</h2>
-    <p>A proposed B2B chemical sourcing and trading brand based in Surat, Gujarat, India. Our focus is connecting customers with suitable suppliers across research, pharmaceutical and textile categories.</p>
-    <p><b>Founder:</b> [Your Full Name]<br><b>Designation:</b> Founder | PhD Research Scholar (Organic Chemistry)</p>
-  </div>
-</section>
+  <section class="pale" id="about">
+    <div class="about rv">
+      <h2 style="color:var(--n);font-size:clamp(26px,3.4vw,34px)">About ChemNext Global</h2>
+      <p>A proposed B2B chemical sourcing and trading brand based in Surat, Gujarat, India. Our focus is connecting
+        customers with suitable suppliers across research, pharmaceutical and textile categories.</p>
+      <p><b>Founder:</b> [Your Full Name]<br><b>Designation:</b> Founder | PhD Research Scholar (Organic Chemistry)</p>
+    </div>
+  </section>
 
-<section class="contact" id="contact">
-  <div class="head rv"><h2>Request a Quote</h2><p>Share your product name, CAS number, grade, quantity and destination for a sourcing enquiry.</p></div>
-  <!-- Replace YOUR_FORM_ID with your Formspree form ID (formspree.io) so enquiries arrive in your email -->
-  <form action="https://formspree.io/f/YOUR_FORM_ID" method="post" class="rv">
-    <input name="name" required placeholder="Your name" autocomplete="name">
-    <input name="company" placeholder="Company name" autocomplete="organization">
-    <input name="email" type="email" required placeholder="Business email" autocomplete="email">
-    <input name="phone" placeholder="Phone / WhatsApp" autocomplete="tel">
-    <input name="product" id="product" placeholder="Product name / CAS No.">
-    <input name="quantity" placeholder="Quantity / grade">
-    <select name="category" id="category">
-      <option value="">Product category</option><option>Fluorescent probes</option><option>APIs</option><option>API intermediates</option><option>Dyes &amp; pigments</option><option>Dye intermediates</option><option>Specialty chemicals</option>
-    </select>
-    <input name="destination" placeholder="Destination">
-    <textarea name="message" placeholder="Specification and requirements"></textarea>
-    <button class="btn" type="submit">Submit Enquiry</button>
-  </form>
-</section>
+  <section class="contact" id="contact">
+    <div class="head rv">
+      <h2>Request a Quote</h2>
+      <p>Share your product name, CAS number, grade, quantity and destination for a sourcing enquiry.</p>
+    </div>
+    <!-- Replace YOUR_FORM_ID with your Formspree form ID (formspree.io) so enquiries arrive in your email -->
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="post" class="rv">
+      <input name="name" required placeholder="Your name" autocomplete="name">
+      <input name="company" placeholder="Company name" autocomplete="organization">
+      <input name="email" type="email" required placeholder="Business email" autocomplete="email">
+      <input name="phone" placeholder="Phone / WhatsApp" autocomplete="tel">
+      <input name="product" id="product" placeholder="Product name / CAS No.">
+      <input name="quantity" placeholder="Quantity / grade">
+      <select name="category" id="category">
+        <option value="">Product category</option>
+        <option>Fluorescent probes</option>
+        <option>APIs &amp; intermediates</option>
+        <option>Dyes &amp; intermediates</option>
+        <option>Specialty chemicals</option>
+        <option>Custom synthesis</option>
+        <option>Consultancy</option>
+      </select>
+      <input name="destination" placeholder="Destination">
+      <textarea name="message" placeholder="Specification and requirements"></textarea>
+      <button class="btn" type="submit">Submit Enquiry</button>
+    </form>
+  </section>
 
-<footer>© 2026 CHEMNEXT GLOBAL &nbsp;•&nbsp; Surat, Gujarat, India &nbsp;|&nbsp; Specialty Chemicals • B2B Trading</footer>
+  <footer>© 2026 CHEMNEXT GLOBAL &nbsp;•&nbsp; Surat, Gujarat, India &nbsp;|&nbsp; Specialty Chemicals • B2B Trading
+  </footer>
 
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
-  var pm=$('#pm'),pbtn=$('#pbtn'),nav=$('#nav'),burger=$('#burger');
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      var $ = function (s, c) { return (c || document).querySelector(s) }, $$ = function (s, c) { return [].slice.call((c || document).querySelectorAll(s)) };
+      var pm = $('#pm'), pbtn = $('#pbtn'), nav = $('#nav'), burger = $('#burger');
 
-  /* mega menu: category -> products shown side by side */
-  function pick(id){
-    $$('.cat').forEach(function(c){c.classList.toggle('on',c.dataset.t===id)});
-    $$('.pane').forEach(function(p){p.classList.toggle('on',p.id===id)});
-  }
-  $$('.cat').forEach(function(c){
-    ['mouseenter','focus','click'].forEach(function(e){c.addEventListener(e,function(){pick(c.dataset.t)})});
-  });
+      /* mega menu: category -> products shown side by side */
+      function pick(id) {
+        $$('.cat').forEach(function (c) { c.classList.toggle('on', c.dataset.t === id) });
+        $$('.pane').forEach(function (p) { p.classList.toggle('on', p.id === id) });
+      }
+      $$('.cat').forEach(function (c) {
+        ['mouseenter', 'focus', 'click'].forEach(function (e) { c.addEventListener(e, function () { pick(c.dataset.t) }) });
+      });
 
-  /* click / tap toggle (touch devices and mobile) */
-  function setOpen(o){pm.classList.toggle('open',o);pbtn.setAttribute('aria-expanded',o)}
-  pbtn.addEventListener('click',function(e){e.stopPropagation();setOpen(!pm.classList.contains('open'))});
-  document.addEventListener('click',function(e){if(!pm.contains(e.target))setOpen(false)});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'){setOpen(false);nav.classList.remove('show');burger.setAttribute('aria-expanded',false)}});
-  burger.addEventListener('click',function(){var s=nav.classList.toggle('show');burger.setAttribute('aria-expanded',s)});
-  $$('nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('show');setOpen(false);if(document.activeElement)document.activeElement.blur()})});
+      /* click / tap toggle (touch devices and mobile) */
+      function setOpen(o) { pm.classList.toggle('open', o); pbtn.setAttribute('aria-expanded', o) }
+      pbtn.addEventListener('click', function (e) { e.stopPropagation(); setOpen(!pm.classList.contains('open')) });
+      document.addEventListener('click', function (e) { if (!pm.contains(e.target)) setOpen(false) });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); nav.classList.remove('show'); burger.setAttribute('aria-expanded', false) } });
+      burger.addEventListener('click', function () { var s = nav.classList.toggle('show'); burger.setAttribute('aria-expanded', s) });
+      $$('nav a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('show'); setOpen(false); if (document.activeElement) document.activeElement.blur() }) });
 
-  /* choosing a product pre-fills the quote form */
-  function fill(cat,prod){
-    var s=$('#category');
-    if(cat){$$('option',s).forEach(function(o){if(o.textContent===cat)s.value=o.value||o.textContent})}
-    if(prod)$('#product').value=prod;
-  }
-  $$('.items').forEach(function(box){
-    $$('a',box).forEach(function(a){a.addEventListener('click',function(){fill(box.dataset.cat,a.textContent);setOpen(false)})});
-  });
-  $$('[data-pick]').forEach(function(a){a.addEventListener('click',function(){fill(a.dataset.pick,'')})});
+      /* choosing a product pre-fills the quote form */
+      function fill(cat, prod) {
+        var s = $('#category');
+        if (cat) { $$('option', s).forEach(function (o) { if (o.textContent === cat) s.value = o.value || o.textContent }) }
+        if (prod) $('#product').value = prod;
+      }
+      $$('.items').forEach(function (box) {
+        $$('a', box).forEach(function (a) { a.addEventListener('click', function () { fill(box.dataset.cat, a.textContent); setOpen(false) }) });
+      });
+      $$('[data-pick]').forEach(function (a) { a.addEventListener('click', function () { fill(a.dataset.pick, '') }) });
 
-  /* scroll reveal */
-  var rv=$$('.rv');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
-    rv.forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
-  }else{rv.forEach(function(el){el.classList.add('in')})}
-})();
-</script>
+      /* scroll reveal */
+      var rv = $$('.rv');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var t = e.target; t.classList.add('in'); io.unobserve(t); setTimeout(function () { t.style.transitionDelay = '' }, 1500) } }) }, { threshold: .15 });
+        rv.forEach(function (el, i) { el.style.transitionDelay = (i % 3) * 90 + 'ms'; io.observe(el) });
+      } else { rv.forEach(function (el) { el.classList.add('in') }) }
+    })();
+  </script>
 </body>
+
 </html>
